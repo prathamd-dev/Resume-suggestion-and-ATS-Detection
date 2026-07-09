@@ -80,6 +80,7 @@ Resume-Suggestion-and-Ats-detection/
 ├── ats.ipynb                # Main Colab notebook
 ├── README.md                # This file
 ├── LICENSE                  # MIT License
-└── sample/
-    └── sample_resume.pdf    # Optional sample resume for testing
+├── requirements.txt         # Standalone dependencies file
+├── project_report.pdf       # Standalone 5-page project report
+└── test.pdf                 # Sample resume for testing
 ```
